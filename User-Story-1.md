@@ -9,6 +9,6 @@ Conversation:
   
 Confirmation:  
 1.Fire at initial hard coded locations during multiple games  
-  *There are some hits and some misses
-2.Fire until the computer hits your ship then continue firing
-  *The computer will continue shooting around your ship(s) until it sinks it/them.
+  *There are some hits and some misses  
+2.Fire until the computer hits your ship then continue firing  
+  *The computer will continue shooting around your ship(s) until it sinks it/them.  
