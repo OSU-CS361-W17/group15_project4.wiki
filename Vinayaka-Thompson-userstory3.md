@@ -6,5 +6,8 @@
 * This will be accompanied by some sort of visual change so the user knows the ui is ready to play.
 
 ## Confirmation 
-1. The user will press place ships one by one
+1. The user will place ships one by one
+   * while the user is placing ships the fire/scan buttons will do nothing
 2. The ui will enable when all 5 ships are placed.
+   * once all ships are placed the fire/scan button's will reinable
+   * Because the disable state has a color change we will be able to see that the buttons are enabled
