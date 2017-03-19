@@ -12,6 +12,7 @@ Conversation:
 4)Using that strategy the AI can still win the game albeit at a much slower pace giving the user a relative advantage.
 
 Confirmation:
+
 1)The game will start with a default setting of easy as denoted on the front end with a slider button
 
 2)The user will place his/her ships on their board and can then begin playing.
